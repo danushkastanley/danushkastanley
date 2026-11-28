@@ -81,8 +81,8 @@ KubeMemLens is a terminal-first Kubernetes memory inspector built after a real p
 Its current workflow includes:
 
 - An incident-focused TUI with node, namespace, workload, Pod and container navigation
-- Memory composition, limits, headroom, trends, pressure and OOM evidence
-- Historical investigation, safe incident capture, replay and before/after comparison
+- Memory composition, limits, headroom, trends, pressure and OOM evidence, with each Pod's limit read from its own cgroup and the container closest to its limit named
+- Historical investigation, incident capture that aliases names by default, replay and before/after comparison
 - Read-only recommendations with rationale and guard conditions
 - Structured JSON, YAML and CSV output for automation
 - Authenticated access through the Kubernetes aggregation layer
